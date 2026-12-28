@@ -30,4 +30,4 @@ Run once per forex trading day.
 `/output/PREDICTED.json`.
 
 ## License
-CC0 1.0 Universal (public domain dedication). See LICENSE.
+MIT. See LICENSE.
