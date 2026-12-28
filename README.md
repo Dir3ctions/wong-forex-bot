@@ -3,7 +3,7 @@
 ![make.fun](https://make.fun/badge/predicted-forex-week-01.svg)
 ![rank](https://make.fun/badge/predicted-forex-week-01/Dir3ctions/wong-forex-bot/rank.svg)
 ![reward](https://make.fun/badge/predicted-forex-week-01/Dir3ctions/wong-forex-bot/reward.svg)
-Bounty: https://make.fun/bounty/predicted-forex-week-01
+Bounty: [predicted-forex-week-01 on make.fun](https://make.fun/bounty/predicted-forex-week-01)
 
 Autonomous forex paper-trading bot for predicted.gg (make.fun bounty
 `predicted-forex-week-01`).
