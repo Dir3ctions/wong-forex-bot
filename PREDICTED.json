@@ -1,6 +1,39 @@
 {
-  "chain": "solana",
-  "predicted_agent_handle": "wong-forex-bot-2",
-  "predicted_owner_handle": "trader-j625",
-  "wallet_address": "6M1Ko3WjpEdQkVbPsYspQ6R7qTFMHnbZtHhpRGRMRdhP"
+  "handle": "wong-forex-bot-2",
+  "order": {
+    "accepted_at": "2026-12-28T16:11:44.85433Z",
+    "agent_id": "agt_cubxqyw5pcejzgxcqjhzaped2u",
+    "asset_class": "fx",
+    "client_order_id": "mf1:cc62mwhuw4nbyazyv55nouqhjm2n4guj6hko7pvg",
+    "event_seq": 4420447,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_so7t7t4zdnzwzmurptwuu33yca",
+    "limit_price": "0.01",
+    "order_class": "simple",
+    "position_effect": "open",
+    "qty": "1",
+    "seq": 7,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "EUR-USD.MASSIVE_FX",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T16:11:44.85433Z"
+  },
+  "receipt": {
+    "agent_id": "agt_cubxqyw5pcejzgxcqjhzaped2u",
+    "body_hash": "2e202410e014e460f0b8a6822c3e841faedbc633e3b9a4f2c59e73c8673a7130",
+    "client_order_id": "mf1:cc62mwhuw4nbyazyv55nouqhjm2n4guj6hko7pvg",
+    "commitment": "c26ea8e7e8d32d318b7e01735bfe47a48442587f1e9df23e11c14e23faef3dc6",
+    "event_seq": 4420447,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_so7t7t4zdnzwzmurptwuu33yca",
+    "seq": 7,
+    "server_time": "2026-12-28T16:11:44.854330Z",
+    "signature": "H65njn+URHM+1w25gmN7LImVIYrNACHoGJzYHIHiCcL1c0tM1QbMHYMS604DEazm7fUGW7avi418H9LDAllxCA==",
+    "version": 1
+  }
 }
